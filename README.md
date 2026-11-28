@@ -27,9 +27,12 @@ Fotos: `public/fotos/` (hoy son cuadros del video de la finca, 720 × 1280). Par
 reemplaza el archivo con el mismo nombre o cambia la ruta en `site.ts`. Fotos nuevas en formato WebP
 y de máximo 1600 px de lado cargan rápido.
 
-Videos: `public/media/finca-portada.mp4` (portada, sin sonido, en bucle; segundos 3 a 23 del video
-original, sin los textos) y `public/media/finca-video.mp4` (video completo, con sonido opcional;
-se descarga solo cuando el visitante llega a esa sección). Póster de la portada: `public/fotos/poster.webp`.
+Videos (horizontales, 16:9): `public/media/portada.mp4` (portada, sin sonido, en bucle; primeros 15
+segundos del video de la finca) y `public/media/video.mp4` (video completo de 41 s, con sonido
+opcional; se descarga solo cuando el visitante llega a esa sección). Cada video se reproduce solo
+mientras está a la vista. Pósters: `public/fotos/portada-poster.webp` y `public/fotos/video-poster.webp`.
+Ningún texto ni botón de la página va encima de los videos; el texto «La vida que me merezco» que se
+ve es parte del video.
 
 ## Trabajar en el proyecto
 

@@ -62,8 +62,10 @@
   .btn-linea { @apply border border-oliva/60 text-oliva-hondo hover:bg-oliva hover:text-white; }
 
   .campo {
-    @apply w-full rounded-xl border border-arena bg-white/80 px-4 py-3 text-base text-bosque outline-none transition-colors duration-300 placeholder:text-tinta/45 focus:border-champan focus:bg-white;
+    @apply w-full min-w-0 max-w-full rounded-xl border border-arena bg-white/80 px-4 py-3 text-base text-bosque outline-none transition-colors duration-300 placeholder:text-tinta/45 focus:border-champan focus:bg-white;
   }
+  .campo::-webkit-date-and-time-value { text-align: left; }
+  input[type='date'].campo { appearance: none; -webkit-appearance: none; min-height: 3.125rem; }
   .campo[aria-invalid='true'] { @apply border-[#b5654f] bg-[#fdf6f3]; }
   .etiqueta { @apply mb-1.5 block text-[0.78rem] font-semibold uppercase text-oliva-hondo; letter-spacing: 0.12em; }
   .error { @apply mt-1.5 text-sm text-[#a24f3a]; }
